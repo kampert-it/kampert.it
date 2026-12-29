@@ -1,4 +1,4 @@
 Contact: mailto:security@kampert.it
-Expires: 2026-12-31T23:59:00.000Z
+Expires: 2027-12-31T23:59:00.000Z
 Preferred-Languages: en
 Canonical: https://kampert.it/.well-known/security.txt
